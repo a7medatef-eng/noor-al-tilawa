@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نور التلاوة | القرآن الكريم كاملًا بصوت أشهر القراء</title>
+<meta name="description" content="نور التلاوة: استمع إلى القرآن الكريم كاملًا بصوت أشهر القراء، اقرأ السور بالتشكيل، تابع من آخر آية، بدون إعلانات.">
+<meta name="theme-color" content="#103D30">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#view">تجاوز إلى المحتوى</a>
+
+<header class="navbar" id="navbar">
+  <div class="nav-wrap">
+    <button class="icon-btn nav-burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+
+    <a class="brand" href="#/" aria-label="نور التلاوة — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+          <path d="M24 9.5c3.4 3.6 5.6 6.9 5.6 10.4 0 2.6-1.5 4.3-3.3 5.6 4.6.9 7.7 3.6 7.7 7.4 0 3.2-2.3 5.6-6 5.6-4.4 0-8.3-3.2-8.3-8.1 0-5.3 3.4-8.7 4.3-14.1.2-2.2 0-4.2 0-6.8Z" fill="currentColor" opacity=".92"/>
+          <circle cx="24" cy="24" r="3.1" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".8"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>نور التلاوة</strong>
+        <small>القرآن الكريم</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+      <a href="#/" data-nav="home">السور</a>
+      <a href="#/reciters" data-nav="reciters">القراء</a>
+      <a href="#/favorites" data-nav="favorites">المفضلة</a>
+      <a href="#/about" data-nav="about">عن الموقع</a>
+    </nav>
+
+    <div class="nav-tools">
+      <form class="nav-search" id="navSearchForm" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="navSearch" type="search" placeholder="ابحث عن سورة…" aria-label="ابحث عن سورة بالاسم أو الرقم" autocomplete="off">
+      </form>
+      <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع الليلي" aria-pressed="false">
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <div class="drawer-head">
+      <span class="drawer-title">القائمة</span>
+      <button class="icon-btn" id="drawerClose" aria-label="إغلاق القائمة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <form class="drawer-search" id="drawerSearchForm" role="search">
+      <input id="drawerSearch" type="search" placeholder="ابحث عن سورة بالاسم أو الرقم…" aria-label="ابحث عن سورة">
+    </form>
+    <nav class="drawer-links" aria-label="التنقل">
+      <a href="#/" data-nav="home">السور</a>
+      <a href="#/reciters" data-nav="reciters">القراء</a>
+      <a href="#/favorites" data-nav="favorites">المفضلة</a>
+      <a href="#/adhkar" data-nav="adhkar">الأذكار</a>
+      <a href="#/about" data-nav="about">عن الموقع</a>
+    </nav>
+  </div>
+</div>
+
+<main id="view" tabindex="-1">
+  <div class="skeleton-home" aria-hidden="true">
+    <div class="sk-hero"></div>
+    <div class="sk-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>نور التلاوة</strong> — القرآن الكريم كاملًا بصوت أشهر القراء، بدون إعلانات.</p>
+    <p class="footer-small">النص القرآني والتلاوات من <a href="https://mp3quran.net" target="_blank" rel="noopener">mp3quran.net</a> بإذن إعادة الاستخدام · <a href="#/about">عن الموقع ومصادر البيانات</a></p>
+  </div>
+</footer>
+
+<section class="player" id="player" hidden aria-label="مشغل التلاوة">
+  <div class="player-inner">
+    <div class="p-meta">
+      <div class="p-cover" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3.2c1.7 1.8 2.8 3.4 2.8 5.2 0 1.3-.7 2.1-1.6 2.8 2.3.4 3.8 1.8 3.8 3.7 0 1.6-1.1 2.8-3 2.8-2.2 0-4.1-1.6-4.1-4 0-2.6 1.7-4.3 2.1-7 .1-1.1 0-2.1 0-3.5Z" fill="currentColor"/></svg>
+      </div>
+      <div class="p-titles">
+        <strong id="pSurah">—</strong>
+        <span id="pReciter">—</span>
+      </div>
+      <button class="icon-btn p-fav" id="pFav" aria-label="أضف السورة إلى المفضلة" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.2-4.4-7.2-9.3A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.2 2.7C19.2 15.6 12 20 12 20Z"/></svg>
+      </button>
+    </div>
+
+    <div class="p-controls">
+      <div class="p-buttons">
+        <button class="icon-btn p-skip" id="pPrev" aria-label="الآية السابقة">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6v12L9 12l9-6Z" fill="currentColor"/><path d="M6 5v14"/></svg>
+        </button>
+        <button class="p-play" id="pPlay" aria-label="تشغيل">
+          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg>
+          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5h3.2v13H8zM12.8 5.5H16v13h-3.2z" fill="currentColor"/></svg>
+          <span class="p-spinner" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn p-skip" id="pNext" aria-label="الآية التالية">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v12l9-6-9-6Z" fill="currentColor"/><path d="M18 5v14"/></svg>
+        </button>
+      </div>
+      <div class="p-track">
+        <span class="p-time" id="pCur">0:00</span>
+        <input type="range" id="pSeek" min="0" max="1000" value="0" step="1" aria-label="شريط تقدم التلاوة">
+        <span class="p-time" id="pDur">0:00</span>
+      </div>
+    </div>
+
+    <div class="p-tools">
+      <span class="p-ayah" id="pAyah">—</span>
+      <button class="chip-btn" id="pSpeed" aria-label="سرعة التشغيل">1×</button>
+      <button class="icon-btn" id="pFollow" aria-label="تتبع الآية الحالية" aria-pressed="true" title="تتبع الآية الحالية">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button class="icon-btn" id="pClose" aria-label="إغلاق المشغل">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="p-error" id="pError" hidden></div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<audio id="audio" preload="metadata"></audio>
+
+<script src="player.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
